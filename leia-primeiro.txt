@@ -1,0 +1,133 @@
+ADL REFORMAS — PROJETO ORGANIZADO PARA ESTUDAR
+
+COMO ABRIR O SITE
+1. Extraia o arquivo ZIP.
+2. Abra a pasta ADL-Reformas-Organizado.
+3. Clique duas vezes em index.html.
+4. Para editar o site, abra a pasta no Visual Studio Code.
+
+ORGANIZAÇÃO DAS PASTAS (DE CIMA PARA BAIXO)
+
+ADL-Reformas-Organizado/
+|
+|-- index.html
+|   Página inicial. É a primeira página que aparece quando o visitante abre o site.
+|
+|-- servicos.html
+|   Mostra os serviços: elétrica, hidráulica, marcenaria, pedreiro e pintura.
+|
+|-- obras.html
+|   Mostra a galeria de fotos e os vídeos dos trabalhos.
+|
+|-- orcamento.html
+|   Contém o formulário para a pessoa pedir um orçamento pelo WhatsApp.
+|
+|-- contato.html
+|   Mostra as informações de contato da ADL.
+|
+|-- redes-sociais.html
+|   Reúne o Instagram e os links do Facebook.
+|
+|-- css/
+|   |
+|   |-- estilos.css
+|       Controla a aparência: cores, tamanhos, fontes, espaçamentos,
+|       Flexbox, CSS Grid e adaptação para celular.
+|
+|-- js/
+|   |
+|   |-- script.js
+|       Controla as ações: menu do celular, animações e formulário
+|       que prepara a mensagem para o WhatsApp.
+|
+|-- midia/
+    |
+    |-- fotos/
+    |   Fotos tratadas que aparecem na galeria e nos cards do site.
+    |
+    |-- videos/
+        Vídeos preparados para assistir na página Obras.
+
+ORDEM RECOMENDADA PARA ENTENDER O CÓDIGO
+
+1. index.html
+   Comece pela página inicial. Procure as tags:
+   - <header>: cabeçalho e menu.
+   - <main>: conteúdo principal.
+   - <section>: cada parte/seção da página.
+   - <footer>: rodapé.
+   - <a>: links e botões de navegação.
+   - <img>: imagens.
+
+2. servicos.html
+   Veja como os serviços são organizados em cards.
+   Cada serviço fica dentro de uma estrutura HTML própria.
+
+3. obras.html
+   Veja como as imagens são organizadas em uma galeria e como os vídeos
+   são exibidos usando a tag <video>.
+
+4. orcamento.html
+   Veja os campos do formulário: nome, telefone, serviço, local e descrição.
+
+5. contato.html e redes-sociais.html
+   Veja como os contatos e os links externos são apresentados.
+
+6. css/estilos.css
+   Leia nesta ordem:
+   - Variáveis de cores em :root.
+   - Regras gerais de texto e página.
+   - Cabeçalho e menu.
+   - Botões.
+   - Seções e cards.
+   - Galeria e vídeos.
+   - Formulário e contatos.
+   - Rodapé.
+   - Regras @media, que adaptam o site para telas menores.
+
+7. js/script.js
+   Leia nesta ordem:
+   - Menu responsivo.
+   - Atualização automática do ano no rodapé.
+   - Animações ao rolar a página.
+   - Envio do formulário para o WhatsApp.
+   - Seleção automática do serviço quando o visitante vem de um card.
+
+O QUE SÃO DIV, FLEXBOX E GRID?
+
+DIV
+A tag <div> cria uma divisão/caixa para agrupar elementos.
+Exemplo:
+<div class="card">
+    <h2>Serviços elétricos</h2>
+    <p>Instalação e manutenção.</p>
+</div>
+
+FLEXBOX
+display: flex organiza elementos em uma direção, lado a lado ou em coluna.
+É útil para menus, botões e alinhamentos.
+
+GRID
+display: grid organiza elementos em linhas e colunas.
+É útil para os cards de serviços e para a galeria de fotos.
+
+COMO ALTERAR INFORMAÇÕES
+
+- Textos: abra o arquivo HTML da página correspondente.
+- Cores e aparência: abra css/estilos.css.
+- Ações e formulário: abra js/script.js.
+- Fotos: substitua os arquivos dentro de midia/fotos mantendo os nomes,
+  ou atualize os caminhos das imagens no HTML.
+- Vídeos: substitua os arquivos dentro de midia/videos e atualize os
+  caminhos em obras.html se mudar os nomes.
+
+CONTATOS CONFIGURADOS
+WhatsApp: (51) 99586-5588
+Instagram: https://www.instagram.com/adl_reformas
+Facebook: quatro links enviados pelo responsável.
+
+IMPORTANTE
+O formulário abre o WhatsApp com a mensagem preenchida. Ele não grava
+os dados em um banco de dados.
+As imagens e vídeos enviados foram mantidos no projeto. As imagens
+receberam ajustes leves de brilho, contraste, cor e nitidez.
